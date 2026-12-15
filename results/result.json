@@ -1,0 +1,16 @@
+{
+ "name": "anom_dagmm",
+ "group": "ANOM",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.9413,
+ "chance": 0.5,
+ "first10_loss": 0.02116,
+ "last10_loss": -0.64804,
+ "gpu_h": 0.005,
+ "gpu": "0",
+ "date": "2026-12-14 08:22",
+ "notes": "DAGMM (Zong et al. 2018): AE (latent 4) + relative Euclidean / cosine errors -> estimation net, GMM K=4, energy + covariance penalty; normal train 7433, test 6699 (4848 anomalies); steps 3000"
+}
